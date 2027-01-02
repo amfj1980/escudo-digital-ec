@@ -1,0 +1,10 @@
+{
+  "name": "Escudo Digital Ecuador",
+  "short_name": "Escudo EC",
+  "description": "Protección diaria de privacidad digital, LOPDP y detector antifraude hecho en Ecuador.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071226",
+  "theme_color": "#0B1C3F",
+  "lang": "es-EC"
+}
